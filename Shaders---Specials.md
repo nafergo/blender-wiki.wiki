@@ -6,3 +6,6 @@
 ## Edges
 ### Pointiness
 ![](https://github.com/nafergo/blender-wiki/blob/main/mixing/pointiness.jpg)
+
+### Normal map
+![](https://github.com/nafergo/blender-wiki/blob/main/edges/ErDWKpkXYAA5On0.jpeg)
